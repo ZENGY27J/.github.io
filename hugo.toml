@@ -30,39 +30,30 @@ enableRobotsTXT = true
   url = '/'
   weight = 10
 [[menu.main]]
-  identifier = 'essay'
-  name = '随笔'
-  url = '/categories/随笔/'
+  identifier = 'posts'
+  name = '文章'
+  url = '/posts/'
   weight = 20
-[[menu.main]]
-  identifier = 'notes'
-  name = '笔记'
-  url = '/categories/笔记/'
-  weight = 30
-[[menu.main]]
-  identifier = 'photos'
-  name = '摄影'
-  url = '/categories/摄影/'
-  weight = 40
 [[menu.main]]
   identifier = 'about'
   name = '关于'
   url = '/about/'
-  weight = 50
+  weight = 30
 [[menu.main]]
   identifier = 'archives'
   name = '归档'
   url = '/archives/'
-  weight = 60
+  weight = 40
 [[menu.main]]
   identifier = 'series'
   name = '系列'
   url = '/series/'
-  weight = 70
+  weight = 50
 [[menu.main]]
   identifier = 'search'
   name = '搜索'
   url = '/search/'
-  weight = 80
+  weight = 60
 [outputs]
   home = ['HTML', 'RSS', 'JSON']
+
