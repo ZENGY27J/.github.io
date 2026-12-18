@@ -16,3 +16,7 @@ enableRobotsTXT = true
   name = '关于'
   url = '/about/'
   weight = 3
+
+[params]
+  author = '林墨'
+  motto = 'Build things, share what you learn.'
