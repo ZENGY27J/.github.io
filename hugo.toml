@@ -1,0 +1,18 @@
+baseURL = 'https://zengy27j.github.io/'
+languageCode = 'zh-cn'
+title = '林墨的技术博客'
+enableRobotsTXT = true
+[params]
+  description = '记录工程实践、系统设计与持续学习。'
+[[menu.main]]
+  name = '首页'
+  url = '/'
+  weight = 1
+[[menu.main]]
+  name = '文章'
+  url = '/posts/'
+  weight = 2
+[[menu.main]]
+  name = '关于'
+  url = '/about/'
+  weight = 3
