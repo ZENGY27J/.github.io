@@ -1,9 +1,18 @@
 baseURL = 'https://zengy27j.github.io/'
 languageCode = 'zh-cn'
 title = '林墨的技术博客'
+theme = 'PaperMod'
 enableRobotsTXT = true
 [params]
+  author = '林墨'
   description = '记录工程实践、系统设计与持续学习。'
+  defaultTheme = 'light'
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowCodeCopyButtons = true
+[params.homeInfoParams]
+  Title = '林墨的技术博客'
+  Content = '记录软件工程、产品思考与持续学习。'
 [[menu.main]]
   name = '首页'
   url = '/'
@@ -16,7 +25,3 @@ enableRobotsTXT = true
   name = '关于'
   url = '/about/'
   weight = 3
-
-[params]
-  author = '林墨'
-  motto = 'Build things, share what you learn.'
