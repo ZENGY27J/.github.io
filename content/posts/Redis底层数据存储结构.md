@@ -1,6 +1,6 @@
 ---
 title: "Redis底层数据结构"
-date: 2020-3-19
+date: 2020-03-19
 draft: false
 # description: ""
 categories: ["文章"]
@@ -73,6 +73,7 @@ typedef struct redisObject {
 
 <!-- 这是一张图片，ocr 内容为：EMBSTR STRING ZIOLIS+ LIST QUICKLIS+ ZIOLIS+ REDIS级批结构 HASH HASHTABLE HASHTABLE SET ZIOLIS+ ZSET SKIPLIS+ -->
 ![](https://cdn.nlark.com/yuque/0/2022/png/22914514/1648619427333-fabe01e5-032c-49e8-b516-81bde43d5ed3.png)
+
 
 
 

@@ -1,6 +1,6 @@
 ---
 title: "Redis基础操作"
-date: 2020-3-22
+date: 2020-03-22
 draft: false
 # description: ""
 categories: ["文章"]
@@ -269,6 +269,7 @@ AOF增大，AOF重写，去除冗余写命令
 
 + 范围分片
 + 哈希分片
+
 
 
 
