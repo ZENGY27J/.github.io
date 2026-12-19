@@ -1,0 +1,13 @@
+{{- define "main" }}
+{{- $heading := .Title }}
+{{- if eq .Type "categories" }}{{ $heading = "分类" }}{{ end }}
+{{- if eq .Type "series" }}{{ $heading = "系列" }}{{ end }}
+{{- if eq .Type "tags" }}{{ $heading = "标签" }}{{ end }}
+<header class="page-header"><h1>{{ $heading }}</h1>{{ with .Description }}<div class="post-description">{{ . }}</div>{{ end }}</header>
+<ul class="terms-tags">
+{{- range $key, $value := .Data.Terms.Alphabetical }}
+{{- $name := .Name }}{{ $count := .Count }}
+{{- with site.GetPage (printf "/%s/%s" $.Type $name) }}<li><a href="{{ .Permalink }}">{{ .LinkTitle }} <sup><strong><sup>{{ $count }}</sup></strong></sup></a></li>{{ end }}
+{{- end }}
+</ul>
+{{- end }}
