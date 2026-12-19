@@ -226,3 +226,4 @@ screen and (min-resolution: 192dpi) {
         display: none;
     }
 }
+/* === 文章目录固定在右侧 === */`r`n@media screen and (min-width: 1200px) {`r`n  .post-single { position: relative; }`r`n  .post-single .toc {`r`n    position: fixed;`r`n    top: 100px;`r`n    left: calc(50% + 390px);`r`n    width: 245px;`r`n    max-height: calc(100vh - 130px);`r`n    overflow-y: auto;`r`n    margin: 0;`r`n    padding: 14px 16px;`r`n    border: 1px solid var(--border);`r`n    border-radius: var(--radius);`r`n    background: var(--entry);`r`n    box-shadow: 0 8px 24px rgba(0,0,0,.04);`r`n  }`r`n  .post-single .toc details { margin: 0; }`r`n  .post-single .toc summary { cursor: default; }`r`n}`r`n@media screen and (max-width: 1199px) {`r`n  .post-single .toc { position: static; max-height: none; }`r`n}`r`n
