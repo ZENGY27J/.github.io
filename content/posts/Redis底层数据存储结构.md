@@ -5,7 +5,7 @@ draft: false
 # description: ""
 categories: ["文章"]
 tags: ["Redis"]
----
+description: "技术文章与实践记录。"`r`n---
 ### 1. redis存储结构
 redis内部整体的存储结构是一个很大的hashmap，内部是数组实现的hash，key冲突通过挂链表去实现。每个dictEntry为一个key/value对象，value为定义的redisObject。
 
@@ -72,6 +72,7 @@ typedef struct redisObject {
 
 <!-- 这是一张图片，ocr 内容为：EMBSTR STRING ZIOLIS+ LIST QUICKLIS+ ZIOLIS+ REDIS级批结构 HASH HASHTABLE HASHTABLE SET ZIOLIS+ ZSET SKIPLIS+ -->
 ![](https://cdn.nlark.com/yuque/0/2022/png/22914514/1648619427333-fabe01e5-032c-49e8-b516-81bde43d5ed3.png)
+
 
 
 

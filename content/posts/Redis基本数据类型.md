@@ -5,7 +5,7 @@ draft: false
 # description: ""
 categories: ["文章"]
 tags: ["Redis"]
----
+description: "技术文章与实践记录。"`r`n---
 
 ### 1. NoSql
 NoSql = not only sql
@@ -219,4 +219,5 @@ OK
 ##### 应用场景
 1. <font style="color:rgb(62, 62, 62);">由于hash数据类型的key-value的特性，用来存储关系型数据库中表记录，是redis中哈希类型最常用的场景。一条记录作为一个key-value，把每列属性值对应成field-value存储在哈希表当中，然后通过key值来区分表当中的主键。</font>
 2. <font style="color:rgb(62, 62, 62);">经常被用来存储用户相关信息。优化用户信息的获取，不需要重复从数据库当中读取，提高系统性能。</font>
+
 
