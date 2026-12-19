@@ -1,11 +1,11 @@
 baseURL = 'https://zengy27j.github.io/'
 languageCode = 'zh-cn'
 defaultContentLanguage = 'zh-cn'
-title = '林墨的技术博客'
+title = '知阳'
 theme = 'PaperMod'
 enableRobotsTXT = true
 [params]
-  author = '林墨'
+  author = '知阳'
   description = '记录、思考、探索。'
   defaultTheme = 'auto'
   ShowReadingTime = true
@@ -19,7 +19,7 @@ enableRobotsTXT = true
   DateFormat = '2006年01月02日'
   images = ['/images/avatar.svg']
   [params.homeInfoParams]
-    Title = '林墨的技术博客'
+    Title = '知阳'
     Content = '记录、思考、探索'
   [[params.socialIcons]]
     name = 'github'
