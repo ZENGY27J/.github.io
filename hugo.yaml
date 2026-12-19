@@ -2,7 +2,7 @@
 # Site-specific values are placeholders; feature params are the ones consumed by
 # the layouts in this repo (see README).
 baseURL: "https://zengy27j.github.io/"
-title: 知阳的技术博客
+title: 知阳BLOG
 theme: [PaperMod, hugo-shortcode-gallery]
 
 enableInlineShortcodes: true
@@ -102,8 +102,8 @@ params:
   languageCode: zh
 
   homeInfoParams:
-    Title: "知阳的技术博客"
-    ImageUrl: /images/avatar.png
+    Title: "知阳"
+    ImageUrl: /images/avatar.jpg
     Content: 记录、思考、探索。
     # moreText: "查看更多"   # text of the "view more" link on the home page
     # moreLink: "posts/"     # target of the "view more" link
