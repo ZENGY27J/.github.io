@@ -262,3 +262,41 @@ screen and (min-resolution: 192dpi) {
     background: var(--entry) !important;
   }
 }
+/* === 文章大纲：参考侧边目录样式 === */
+@media screen and (min-width: 1100px) {
+  details.toc {
+    position: fixed !important;
+    top: 84px !important;
+    left: calc(50% + 380px) !important;
+    width: 260px !important;
+    max-height: calc(100vh - 105px) !important;
+    overflow-y: auto !important;
+    margin: 0 !important;
+    padding: 0 0 0 14px !important;
+    border: 0 !important;
+    border-left: 2px solid var(--border) !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    scrollbar-width: thin;
+    scrollbar-color: var(--tertiary) transparent;
+  }
+  details.toc summary {
+    padding: 0 0 10px 10px !important;
+    font-size: 14px !important;
+    font-weight: 600;
+    color: var(--primary);
+    list-style: none;
+  }
+  details.toc summary::-webkit-details-marker { display: none; }
+  details.toc .inner { padding: 0 0 0 10px !important; }
+  details.toc ul { margin: 0 !important; padding-left: 18px !important; list-style: none !important; }
+  details.toc > .inner > ul { padding-left: 0 !important; }
+  details.toc li { margin: 0 !important; padding: 4px 0 !important; line-height: 1.45 !important; list-style: none !important; }
+  details.toc li::before { display: none !important; }
+  details.toc a { color: var(--secondary) !important; font-size: 14px !important; text-decoration: none !important; }
+  details.toc a:hover { color: var(--primary) !important; }
+}
+@media screen and (max-width: 1099px) {
+  details.toc { position: static !important; }
+}
