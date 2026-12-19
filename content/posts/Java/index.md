@@ -1,6 +1,6 @@
 ---
 title: "java基础"
-date: 2018-5-2
+date: 2018-05-02
 draft: false
 description: "打牢基础。"
 author: "知阳"
@@ -265,3 +265,4 @@ java8：
 + 默认方法：接口中有可以实现的方法
 + Date Time API：加强对日期和时间的处理
 + Optional：解决空指针异常
+
