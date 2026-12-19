@@ -5,7 +5,8 @@ draft: false
 # description: ""
 categories: ["文章"]
 tags: ["Redis"]
-description: "技术文章与实践记录。"`r`n---
+description: "技术文章与实践记录。"
+---
 非关系型数据库，key-value的形式
 
 key的类型只能是string字符串，值的类型为五种：字符串，列表，集合，散列表，有序集合（String，list，set，hash，zset）
@@ -268,5 +269,6 @@ AOF增大，AOF重写，去除冗余写命令
 
 + 范围分片
 + 哈希分片
+
 
 
