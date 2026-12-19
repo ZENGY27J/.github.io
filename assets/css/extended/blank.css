@@ -248,3 +248,17 @@ screen and (min-resolution: 192dpi) {
 @media screen and (max-width: 1099px) {
   .post-single > details.toc { position: static; }
 }
+/* 强制右侧目录，兼容 PaperMod 的 details.toc 结构 */
+@media screen and (min-width: 1100px) {
+  details.toc {
+    position: fixed !important;
+    top: 90px !important;
+    left: calc(50% + 370px) !important;
+    width: 250px !important;
+    max-height: calc(100vh - 120px) !important;
+    overflow-y: auto !important;
+    z-index: 100 !important;
+    margin: 0 !important;
+    background: var(--entry) !important;
+  }
+}
